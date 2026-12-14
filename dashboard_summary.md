@@ -1,4 +1,4 @@
-### Sinyal Özeti (14.12.2026 05:05 TSİ)
+### Sinyal Özeti (14.12.2026 20:17 TSİ)
 
 **UYARI:** Bu araç bir KARAR DESTEK ARACIDIR. Backtest sonuçları negatif çıkmıştır. Sinyaller tek başına alfa garantisi vermez.
 
